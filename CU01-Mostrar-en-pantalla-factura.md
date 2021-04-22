@@ -16,10 +16,10 @@
 |Autor|Sistema|
 |--------|------------------------|
 |1. Ejecutar la aplicación.|   |
-|2. Ingresar los datos solicitados y dar clic en el boton "Buscar".|3. Mostrar una ventana donde se vea la respectiva factura.|
+|2. Ingresar los datos solicitados y dar clic en el botón "Buscar".|3. Mostrar una ventana donde se vea la respectiva factura.|
 
 ### Excepciones
 |Paso|Solución|
 |--------|------------------------|
-|1. Ejecutar la aplicación|   |
-|2. Seleccionar alguno de los dos botones que se muestran en pantalla|3. Mostrar una nueva ventana según el botón elegido por el usuario|
+|1. Ejecutar la aplicación.|   |
+|2. Falta que llene algunos datos solicitados para que muestre la factura.|3. Mostrar una nueva ventana donde vea un mensaje indicándole que no es posible mostrar la factura por falta de informacion.|
