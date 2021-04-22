@@ -1,3 +1,3 @@
 |Código|Descripción|  Usuario  |Desarrollador|
 |------|------------------------------|-------------------|-------------|
-|RF_001|Se requiere que la aplicación al momento de ser ejecutada, muestre las opciones de “agendar visita” y “visualizar visitas generadas” por medio de dos botones, con el mismo nombre de su función. Dependiendo del botón seleccionado, se habilitará su respectivo panel.| Angie Gonzales|Eliana Acosta|
+|RF_001|Quiero que la aplicación me imprima una factura y me la muestre en pantalla. La factura debe contener los datos de la placa, el nombre del propietario, la hora de entrada, la hora de salida, fecha y el valor total a pagar.| Omar Perez|Salomón Saavedra|
