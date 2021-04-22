@@ -10,7 +10,7 @@
 |Requerimiento base|RF_001|
 |Precondiciones|¿Que pasa antes de la ejecución del caso de uso?|
 |PostCondiciones|Muestra en pantalla la opción de elegir el tipo de vehículo, placa, nombre del propietario y elegir la fecha|
-|Mockup|![CU_01](https://user-images.githubusercontent.com/79289654/115762354-feb2f780-a368-11eb-9a41-15865b3a7a6f.png)|
+|Mockup|![CU_01](https://user-images.githubusercontent.com/79289635/115794517-b9f08600-a393-11eb-9b88-445bad8408c1.jpg))|
 
 ### Flujo
 |Autor|Sistema|
