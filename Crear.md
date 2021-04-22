@@ -5,8 +5,8 @@
 |Actor|Salomon Saavedra - 22/04/2021|
 |Nombre|Mostrar en pantalla factura del parqueadero|
 |Descripción| Quiero que la aplicación me imprima una factura y me la muestre en pantalla. La factura debe contener los datos de la placa, el nombre del propietario, la hora de entrada, la hora de salida, fecha y el valor total a pagar.|
-|Datos entrada|N/A|
-|Datos salida|N/A|
+|Datos entrada|Placa, Nombre de Propietario, Fecha, Tipo de Vehículo|
+|Datos salida|Factura; Placa, Nombre de Propietario, Fecha, Tipo de Vehículo, Valor a Pagar |
 |Requerimiento base|RF_001|
 |Precondiciones|¿Que pasa antes de la ejecución del caso de uso?|
 |PostCondiciones|Muestra en pantalla la opción de elegir el tipo de vehículo, placa, nombre del propietario y elegir la fecha|
@@ -16,7 +16,7 @@
 |Autor|Sistema|
 |--------|------------------------|
 |1. Ejecutar la aplicación|   |
-|2. Ingresar los datos solicitados y dar clic en el boton "Buscar".|3. Mostrar una nueva ventana según el botón elegido por el usuario|
+|2. Ingresar los datos solicitados y dar clic en el boton "Buscar".|3. Mostrar una ventana donde se vea la respectiva factura|
 
 ### Excepciones
 |Paso|Solución|
