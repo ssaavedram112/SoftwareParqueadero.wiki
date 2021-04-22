@@ -3,20 +3,20 @@
 |Campo|Información|
 |--------|------------------------|
 |Actor|Salomon Saavedra - 22/04/2021|
-|Nombre|Mostrar en pantalla factura del parqueadero|
+|Nombre|Mostrar en pantalla factura del parqueadero.|
 |Descripción| Quiero que la aplicación me imprima una factura y me la muestre en pantalla. La factura debe contener los datos de la placa, el nombre del propietario, la hora de entrada, la hora de salida, fecha y el valor total a pagar.|
-|Datos entrada|Placa, Nombre de Propietario, Fecha, Tipo de Vehículo|
-|Datos salida|Factura; Placa, Nombre de Propietario, Fecha, Tipo de Vehículo, Valor a Pagar |
+|Datos entrada|Placa, Nombre de Propietario, Fecha, Tipo de Vehículo.|
+|Datos salida|Factura; Placa, Nombre de Propietario, Fecha, Tipo de Vehículo, Valor a Pagar.|
 |Requerimiento base|RF_001|
 |Precondiciones|¿Que pasa antes de la ejecución del caso de uso?|
-|PostCondiciones|Muestra en pantalla la opción de elegir el tipo de vehículo, placa, nombre del propietario y elegir la fecha|
+|PostCondiciones|Muestra en pantalla la opción de elegir el tipo de vehículo, placa, nombre del propietario y elegir la fecha.|
 |Mockup|![CU_01](https://user-images.githubusercontent.com/79289635/115794517-b9f08600-a393-11eb-9b88-445bad8408c1.jpg))|
 
 ### Flujo
 |Autor|Sistema|
 |--------|------------------------|
-|1. Ejecutar la aplicación|   |
-|2. Ingresar los datos solicitados y dar clic en el boton "Buscar".|3. Mostrar una ventana donde se vea la respectiva factura|
+|1. Ejecutar la aplicación.|   |
+|2. Ingresar los datos solicitados y dar clic en el boton "Buscar".|3. Mostrar una ventana donde se vea la respectiva factura.|
 
 ### Excepciones
 |Paso|Solución|
