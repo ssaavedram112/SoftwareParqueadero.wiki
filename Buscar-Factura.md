@@ -1,4 +1,4 @@
-## Mostrar en pantalla botones interactivos
+## Mostrar en pantalla la factura 
 ### Identificación 
 |Campo|Información|
 |--------|------------------------|
