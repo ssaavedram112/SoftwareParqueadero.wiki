@@ -1,0 +1,3 @@
+|Código|Descripción|  Usuario  |Desarrollador|
+|------|------------------------------|-------------------|-------------|
+|RF_001|Se requiere que la aplicación al momento de ser ejecutada, muestre las opciones de “agendar visita” y “visualizar visitas generadas” por medio de dos botones, con el mismo nombre de su función. Dependiendo del botón seleccionado, se habilitará su respectivo panel.| Angie Gonzales|Eliana Acosta|
