@@ -1,0 +1,25 @@
+## Mostrar en pantalla la factura 
+### Identificación 
+|Campo|Información|
+|--------|------------------------|
+|Actor|Salomon Saavedra - 22/04/2021|
+|Nombre|Mostrar en pantalla factura del parqueadero.|
+|Descripción|Imprimir una factura y mostrarla en pantalla. La factura debe contener los datos de la placa, el nombre del propietario, la hora de entrada, la hora de salida, fecha y el valor total a pagar.|
+|Datos entrada|Placa, Nombre de Propietario, Fecha, Tipo de Vehículo.|
+|Datos salida|Factura; Placa, Nombre de Propietario, Fecha, Tipo de Vehículo, Valor a Pagar.|
+|Requerimiento base|RF_001|
+|Precondiciones|Los campos Placa y Nombre de Propietario deben estar completados correctamente y el Tipo de Vehículo seleccionado.|
+|PostCondiciones|Muestra en pantalla la opción de elegir el tipo de vehículo, placa, nombre del propietario y elegir la fecha.|
+|Mockup|![CU_01](https://user-images.githubusercontent.com/79289635/115794517-b9f08600-a393-11eb-9b88-445bad8408c1.jpg))|
+
+### Flujo
+|Autor|Sistema|
+|--------|------------------------|
+|1. Ejecutar la aplicación.|   |
+|2. Ingresar los datos solicitados y dar clic en el botón "Buscar".|3. Mostrar una ventana donde se vea la respectiva factura.|
+
+### Excepciones
+|Paso|Solución|
+|--------|------------------------|
+|1. Ejecutar la aplicación.|   |
+|2. Falta que llene algunos datos solicitados para que muestre la factura.|3. Mostrar una nueva ventana donde vea un mensaje indicándole que no es posible mostrar la factura por falta de informacion.|
