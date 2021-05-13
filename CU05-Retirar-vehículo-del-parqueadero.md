@@ -7,7 +7,7 @@
 |Descripción|Retirar los vehículos del parqueadero y así el sistema cambia la disponibilidad del parqueadero de manera automática. Se deben solicitar los datos de la placa del vehículo, el nombre del propietario y el tipo del vehículo (automóvil o moto) y también aparecerá el botón “Salir” para sacarme del panel sin crear ni modificar nada.|
 |Datos entrada|Placa, Nombre de Propietario, Tipo de Vehículo.|
 |Datos salida|Factura del vehículo.|
-|Requerimiento base|RF_008|
+|Requerimiento base|RF_007|
 |Precondiciones|Los campos "Placa" y "Nombre de Propietario" deben estar completados correctamente y el "Tipo de Vehículo" seleccionado.|
 |PostCondiciones|N/A.|
 |Mockup|![CU_01](https://user-images.githubusercontent.com/79289635/115794517-b9f08600-a393-11eb-9b88-445bad8408c1.jpg))|
