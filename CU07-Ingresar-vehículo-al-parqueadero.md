@@ -6,7 +6,7 @@
 |Nombre|Ingresar vehículo al parqueadero.|
 |Descripción|Ingresar vehículo al parqueadero y que se cambie el estado a ocupado de un espacio que se encuentre disponible del parqueadero, realizar cada vez que ingrese un vehículo. Esto se debe dar gracias a un botón “Ingresar” que abre un nuevo panel donde se solicita; nombre completo del propietario, placa del vehículo, tipo de vehículo, la hora de entrada se debe tomar por sistema. En el panel debe haber un botón de aceptar y cancelar, en caso de aceptar se debe agregar a una lista de vehículos que se encuentran dentro del parqueadero junto con la posición del parqueadero que ocupó y en caso de cancelar debe sacarme del panel sin crear ni modificar nada.|
 |Datos entrada|Placa, Nombre de Propietario, Fecha, Tipo de Vehículo.|
-|Datos salida|Factura; Posición en el parqueadero que ocupa el vehículo.|
+|Datos salida|Posición en el parqueadero que ocupa el vehículo.|
 |Requerimiento base|RF_008|
 |Precondiciones|Los campos "Placa" y "Nombre de Propietario" deben estar completados correctamente y el "Tipo de Vehículo" seleccionado.|
 |PostCondiciones|N/A.|
@@ -22,4 +22,4 @@
 |Paso|Solución|
 |--------|------------------------|
 |1. Ejecutar la aplicación.|   |
-|2. Falta que llene algunos datos solicitados para que muestre la factura.|3. Mostrar una nueva ventana donde vea un mensaje indicándole que no es posible ingresar el vehículo por falta de información.|
+|2. Falta que llene algunos datos solicitados para ingresar el vehículo.|3. Mostrar una nueva ventana donde vea un mensaje indicándole que no es posible ingresar el vehículo por falta de información.|
