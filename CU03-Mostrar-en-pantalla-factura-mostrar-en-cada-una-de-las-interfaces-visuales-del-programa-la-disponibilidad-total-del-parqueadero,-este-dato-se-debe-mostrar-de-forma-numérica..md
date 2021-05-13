@@ -15,8 +15,8 @@
 ### Flujo
 |Autor|Sistema|
 |--------|------------------------|
-|1. Ejecutar la aplicación.|   ||2. Mostrar en las interfaces visuales la disponibilidad en todo momento.|
-|2. Mostrar en las interfaces visuales la disponibilidad en todo momento.|
+|1. Ejecutar la aplicación.|2. Mostrar en las interfaces visuales la disponibilidad en todo momento.|
+
 
 ### Excepciones
 |Paso|Solución|
