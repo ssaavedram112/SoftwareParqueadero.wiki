@@ -6,7 +6,7 @@
 |Nombre|Buscar clientes frecuentes del parqueadero|
 |Descripción|Buscar el historial de las veces que un automóvil ha ingresado al parqueadero con el número de la placa, trayendo la información de las facturas para cada ocasión que el vehículo ha ingresado. Con el fin de saber qué clientes son más frecuentes para brindar ofertas o posibles premiaciones en fechas especiales. Esta información se debe mostrar en esa misma interfaz visual.|
 |Datos entrada|Placa y Tipo de Vehículo.|
-|Datos salida|Factura; Descuentos disponibles y valor a pagar.|
+|Datos salida|Descuentos disponibles y valor a pagar.|
 |Requerimiento base|RF_001, RF_006|
 |Precondiciones|El campo "Placa" debe estar completado correctamente y "Tipo de Vehículo" seleccionado.|
 |PostCondiciones|Muestra en pantalla el descuento aplicado al valor a pagar del cliente frecuente.|
