@@ -2,7 +2,7 @@
 |Código|Nombre corto|Prioridad|
 |---|-------------------------------------------|-----------|
 |[CU01](CU01-Mostrar-en-pantalla-factura)|Mostrar en pantalla factura.|Media|
-|[CU02](CU02-Buscar registros de automóviles y motocicletas)|Mostrar en pantalla factura.|Alta|
+|[CU02](CU02-Buscar-registros-de-automóviles-y-motocicletas)|Buscar registros de automóviles y motocicletas.|Alta|
 |[CU03](CU03-Mostrar-en-pantalla-factura)|Mostrar en pantalla factura.|Baja|
 |[CU04](CU04-Mostrar-en-pantalla-factura)|Mostrar en pantalla factura.|Media|
 |[CU05](CU05-Mostrar-en-pantalla-factura)|Mostrar en pantalla factura.|Alta|
