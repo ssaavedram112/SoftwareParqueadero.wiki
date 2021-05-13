@@ -1,4 +1,4 @@
-## Mostrar en pantalla la factura 
+## Buscar registros de automóviles y motocicletas.
 ### Identificación 
 |Campo|Información|
 |--------|------------------------|
