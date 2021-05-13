@@ -7,4 +7,4 @@
 |[CU04](CU04-Mostrar-panel-de-control-de-la-aplicación)|Mostrar panel de control de la aplicación.|Media|
 |[CU05](CU05-Mostrar-en-pantalla-factura)|Mostrar en pantalla factura.|Alta|
 |[CU06](CU06-Buscar-clientes-frecuentes)|Buscar clientes frecuentes.|Media|
-|[CU07](CU07-Mostrar-en-pantalla-factura)|Mostrar en pantalla factura.|Media|
+|[CU07](CU07-Cambiar-estado-de-disponibilidad-del-parqueadero)|Cambiar estado de disponibilidad del parqueadero.|Media|
