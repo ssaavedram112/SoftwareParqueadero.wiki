@@ -1,7 +1,7 @@
 ### Listado general de casos de uso
 |Código|Nombre corto|Prioridad|
 |---|-------------------------------------------|-----------|
-|[CU01](CU01-Mostrar-en-pantalla-factura)|Mostrar en pantalla factura.|Media|
+|[CU01](CU01-Generar-la-factura-del-cliente )|Generar la factura del cliente.|Media|
 |[CU02](CU02-Buscar-registros-de-automóviles-y-motocicletas)|Buscar registros de automóviles y motocicletas.|Alta|
 |[CU03](CU03-Mostrar-disponibilidad-de-espacios-en-el-parqueadero)|Mostrar disponibilidad de espacios en el parqueadero.|Media|
 |[CU04](CU04-Mostrar-panel-de-control-de-la-aplicación)|Mostrar panel de control de la aplicación.|Media|
