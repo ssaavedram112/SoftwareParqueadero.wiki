@@ -1,6 +1,6 @@
 ### Listado general de casos de uso
 |Código|Nombre corto|Prioridad|Estado|
-|---|-------------------------------------------|-----------|
+|---|-------------------------------------------|-----------|-------------|
 |[CU01](CU01-Generar-la-factura-del-cliente )|Generar la factura del cliente.|Alta|
 |[CU02](CU02-Buscar-registros-de-automóviles-y-motocicletas)|Buscar registros de automóviles y motocicletas.|Media|
 |[CU03](CU03-Mostrar-disponibilidad-de-espacios-en-el-parqueadero)|Mostrar disponibilidad de espacios en el parqueadero.|Media|
