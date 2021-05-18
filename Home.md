@@ -3,4 +3,4 @@ Software de parqueadero el cual permite controlar la entrada y salida de vehícu
 | Requerimientos | Versión |
 |----------|-------|
 | JDK | 1.8 o Superior |
-| Base de datos | phpMyAdmin/Xamppp - SqLite |
+| Base de datos | phpMyAdmin/Xampp - SqLite |
