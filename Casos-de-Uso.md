@@ -6,4 +6,4 @@
 |[CU03](CU03-Mostrar-panel-de-control-de-la-aplicación)|Mostrar panel de control de la aplicación.|Media|
 |[CU04](CU04-Retirar-vehículo-del-parqueadero)|Retirar vehículo del parqueadero.|Alta|En Desarrollo|
 |[CU05](CU05-Buscar-clientes-frecuentes)|Buscar clientes frecuentes.|Media|
-|[CU06](CU06-Ingresar-vehículo-al-parqueadero)|Ingresar vehículo al parqueadero.|Alta|En Desarrollo|
+|[CU06](CU06-Ingresar-vehículo-al-parqueadero)|Ingresar vehículo al parqueadero.|Alta|Finalizado|
