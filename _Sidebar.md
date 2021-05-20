@@ -5,3 +5,5 @@
 -
 *[Diagrama de Casos de Usos](Diagrama-de-Casos-de-Usos)
 -
+*[Diagrama de Clases](Diagrama-de-Clases)
+-
